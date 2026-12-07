@@ -1,6 +1,6 @@
 # Oggie Sutrisna
 
-Senior Software Engineer and Tech Lead in Bali, Indonesia. 8+ years building backend systems and web APIs.
+Software Engineer and Tech Lead in Bali, Indonesia. 8+ years building backend systems and web APIs.
 
 ### Now
 - Software Engineer, currently working remotely
